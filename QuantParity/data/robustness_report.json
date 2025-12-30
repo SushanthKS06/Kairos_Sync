@@ -1,0 +1,310 @@
+{
+  "backtest_metrics": {
+    "sharpe_ratio": 4.7454079153716515,
+    "sortino_ratio": 14.96100030157833,
+    "calmar_ratio": 2.411181580964409,
+    "max_drawdown": -0.40153102535216006,
+    "compound_return": 0.9681642125148815,
+    "win_rate": 0.5245901639344263,
+    "exposure": 0.8172043010752689,
+    "avg_holding_time": 3.1147540983606556,
+    "total_trades": 61,
+    "total_pnl": 9681.642125148815,
+    "profit_factor": 2.486835727984099,
+    "avg_win": 506.0380303205194,
+    "avg_loss": -224.53706362440718,
+    "expectancy": 158.71544467457073
+  },
+  "walk_forward": {
+    "total_windows": 3,
+    "total_trades": 154,
+    "avg_final_equity": 17772.346675201876,
+    "equity_std": 1738.5781663158843,
+    "consistency_score": 10.222345488705969,
+    "results": [
+      {
+        "start": "2023-01-01",
+        "end": "2023-01-31",
+        "trades": 61,
+        "final_equity": 19681.642125148814
+      },
+      {
+        "start": "2023-01-31",
+        "end": "2023-03-02",
+        "trades": 47,
+        "final_equity": 15476.086404001146
+      },
+      {
+        "start": "2023-03-02",
+        "end": "2023-03-31",
+        "trades": 46,
+        "final_equity": 18159.311496455666
+      }
+    ]
+  },
+  "monte_carlo": {
+    "num_simulations": 500,
+    "equity_percentiles": {
+      "5th": 9709.988326614905,
+      "25th": 14057.42657010588,
+      "50th": 17840.579117759884,
+      "75th": 22944.851153014875,
+      "95th": 31141.105489559734
+    },
+    "drawdown_percentiles": {
+      "5th": -0.291677692035091,
+      "25th": -0.12731547642580704,
+      "50th": -0.04836990905193711,
+      "75th": -0.006558636058873391,
+      "95th": 0.07051059507408514
+    },
+    "probability_positive": 0.934
+  },
+  "multi_symbol": {
+    "symbols_tested": 2,
+    "successful_tests": 2,
+    "avg_return": 1.3466290722738417,
+    "return_std": 0.3784648597589605,
+    "min_return": 0.9681642125148813,
+    "max_return": 1.7250939320328023,
+    "results": {
+      "BTCUSDT": {
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      },
+      "ETHUSDT": {
+        "trades": 59,
+        "final_equity": 27250.939320328023,
+        "total_return": 1.7250939320328023
+      }
+    }
+  },
+  "parameter_sensitivity": {
+    "total_combinations": 27,
+    "best_parameters": {
+      "ema_period": 15,
+      "atr_sl_mult": 1.5,
+      "atr_tp_mult": 2.5
+    },
+    "best_return": 1.0078335709552304,
+    "all_results": [
+      {
+        "ema_period": 15,
+        "atr_sl_mult": 1.5,
+        "atr_tp_mult": 2.5,
+        "trades": 62,
+        "final_equity": 20078.335709552302,
+        "total_return": 1.0078335709552304
+      },
+      {
+        "ema_period": 15,
+        "atr_sl_mult": 1.5,
+        "atr_tp_mult": 3.0,
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      },
+      {
+        "ema_period": 15,
+        "atr_sl_mult": 1.5,
+        "atr_tp_mult": 3.5,
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      },
+      {
+        "ema_period": 15,
+        "atr_sl_mult": 2.0,
+        "atr_tp_mult": 2.5,
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      },
+      {
+        "ema_period": 15,
+        "atr_sl_mult": 2.0,
+        "atr_tp_mult": 3.0,
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      },
+      {
+        "ema_period": 15,
+        "atr_sl_mult": 2.0,
+        "atr_tp_mult": 3.5,
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      },
+      {
+        "ema_period": 15,
+        "atr_sl_mult": 2.5,
+        "atr_tp_mult": 2.5,
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      },
+      {
+        "ema_period": 15,
+        "atr_sl_mult": 2.5,
+        "atr_tp_mult": 3.0,
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      },
+      {
+        "ema_period": 15,
+        "atr_sl_mult": 2.5,
+        "atr_tp_mult": 3.5,
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      },
+      {
+        "ema_period": 20,
+        "atr_sl_mult": 1.5,
+        "atr_tp_mult": 2.5,
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      },
+      {
+        "ema_period": 20,
+        "atr_sl_mult": 1.5,
+        "atr_tp_mult": 3.0,
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      },
+      {
+        "ema_period": 20,
+        "atr_sl_mult": 1.5,
+        "atr_tp_mult": 3.5,
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      },
+      {
+        "ema_period": 20,
+        "atr_sl_mult": 2.0,
+        "atr_tp_mult": 2.5,
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      },
+      {
+        "ema_period": 20,
+        "atr_sl_mult": 2.0,
+        "atr_tp_mult": 3.0,
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      },
+      {
+        "ema_period": 20,
+        "atr_sl_mult": 2.0,
+        "atr_tp_mult": 3.5,
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      },
+      {
+        "ema_period": 20,
+        "atr_sl_mult": 2.5,
+        "atr_tp_mult": 2.5,
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      },
+      {
+        "ema_period": 20,
+        "atr_sl_mult": 2.5,
+        "atr_tp_mult": 3.0,
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      },
+      {
+        "ema_period": 20,
+        "atr_sl_mult": 2.5,
+        "atr_tp_mult": 3.5,
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      },
+      {
+        "ema_period": 25,
+        "atr_sl_mult": 1.5,
+        "atr_tp_mult": 2.5,
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      },
+      {
+        "ema_period": 25,
+        "atr_sl_mult": 1.5,
+        "atr_tp_mult": 3.0,
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      },
+      {
+        "ema_period": 25,
+        "atr_sl_mult": 1.5,
+        "atr_tp_mult": 3.5,
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      },
+      {
+        "ema_period": 25,
+        "atr_sl_mult": 2.0,
+        "atr_tp_mult": 2.5,
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      },
+      {
+        "ema_period": 25,
+        "atr_sl_mult": 2.0,
+        "atr_tp_mult": 3.0,
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      },
+      {
+        "ema_period": 25,
+        "atr_sl_mult": 2.0,
+        "atr_tp_mult": 3.5,
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      },
+      {
+        "ema_period": 25,
+        "atr_sl_mult": 2.5,
+        "atr_tp_mult": 2.5,
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      },
+      {
+        "ema_period": 25,
+        "atr_sl_mult": 2.5,
+        "atr_tp_mult": 3.0,
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      },
+      {
+        "ema_period": 25,
+        "atr_sl_mult": 2.5,
+        "atr_tp_mult": 3.5,
+        "trades": 61,
+        "final_equity": 19681.642125148814,
+        "total_return": 0.9681642125148813
+      }
+    ]
+  }
+}

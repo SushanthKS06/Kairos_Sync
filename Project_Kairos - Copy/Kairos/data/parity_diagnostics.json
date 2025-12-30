@@ -1,0 +1,24 @@
+{
+  "total_backtest": 1,
+  "total_live": 1,
+  "matched": 0,
+  "live_session_file": "",
+  "mismatches_by_index": 2,
+  "mismatches_by_direction": 0,
+  "mismatches_by_price": 0,
+  "mismatches_by_timestamp": 0,
+  "partial_match_direction_only": 0,
+  "partial_match_time_only": 0,
+  "partial_match_price_only": 0,
+  "price_diffs_bps": [],
+  "timing_diffs_seconds": [],
+  "unmatched_backtest_trades": [
+    0
+  ],
+  "unmatched_live_trades": [
+    0
+  ],
+  "price_stats": null,
+  "timing_stats": null,
+  "match_results": []
+}
